@@ -34,7 +34,7 @@ const IS_TOUCH = ('ontouchstart' in window) || navigator.maxTouchPoints > 0;
     #touch .pad { position: absolute; bottom: calc(14px + env(safe-area-inset-bottom)); display: flex; gap: 14px; align-items: flex-end; }
     #touch .pad.left { left: calc(14px + env(safe-area-inset-left)); }
     #touch .pad.right { right: calc(14px + env(safe-area-inset-right)); }
-    #touch .sys { position: absolute; top: calc(8px + env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); display: flex; gap: 10px; }
+    #touch .sys { position: absolute; bottom: calc(10px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); display: flex; gap: 10px; }
     #touch .btn {
       pointer-events: auto; width: 68px; height: 68px; border-radius: 50%;
       display: flex; align-items: center; justify-content: center;
